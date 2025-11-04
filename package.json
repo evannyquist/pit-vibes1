@@ -1,0 +1,15 @@
+{
+  "name": "pit-vibes",
+  "private": true,
+  "packageManager": "pnpm@9.0.0",
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev:web": "pnpm -C apps/web dev",
+    "dev:worker": "pnpm -C apps/worker dev",
+    "dev": "turbo run dev --parallel",
+    "build": "turbo run build"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.0"
+  }
+}
